@@ -5,4 +5,3 @@ Welcome to the DiBosonAnalysis wiki!
 
 ##Study with WPrime samples
 
-#T\bar{T} study
