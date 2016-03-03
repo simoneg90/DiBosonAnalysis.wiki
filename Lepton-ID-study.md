@@ -43,6 +43,7 @@ The only difference is the point 4. of the analysis step:
 
 4'. ln -sf analysisClass_ttbarStudy_WPrimeControl.C src/analysisClass.C
 
+To obtain the ratio plot, open the output file with root, declare a TGraphAsymmErrors* gr=TGraphAsymmErrors(), gr->Divide(ele_GOOD_1, ele_RECO_1), gr->Draw("ZAP").
 
 
 
