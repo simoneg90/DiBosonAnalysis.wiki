@@ -63,5 +63,6 @@ The schema of plotList.txt is:
 | signal    | rootfile4 | 1       | variableToPlot | cutToApply | histoBin | xMin   | xMax  | xTitle  | yTitle  |
 
 Of course this is only a schematic table, you don't have to put '|' in your plotList.txt as well as you don't have to put the title for each columns (legName, file, ...).
+
 If cuts are not necessary, just put '-' instead of cutToApply. The labels 'data' and 'signal' *must not* have capital letters or numbers. Are possible more files for data and signal, and many signals files (each one with a different label).
 
