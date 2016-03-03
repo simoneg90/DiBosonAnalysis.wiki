@@ -27,8 +27,9 @@ The output (rootFile) contains 2 histograms which can be used to compute the rat
 At genLevel the only selectio is very loose:
 * pt>30 GeV
 * |eta|<2.5
-whilw the request on the recoLepton is just related to the DeltaR in respect to the gen one. We search for the closest (to the gen lepton) reco lepton, meaning with the minimun DeltaR; if it is less then 0.1 the particle reconstructed is associated with the gen one and is marked as _good_. These _good_ reco particles are requested to pass the ID to be counted in the efficiency.
 
+while the request on the recoLepton is just related to the DeltaR in respect to the gen one. We search for the closest (to the gen lepton) reco lepton, meaning with the minimun DeltaR; if it is less then 0.1 the particle reconstructed is associated with the gen one and is marked as _good_. These _good_ reco particles are requested to pass the ID to be counted in the efficiency.
+To compute the efficiency, for now we use just a TGraphAsymmErrors computed 'online' with root -l output.root. Using the function Divide(), we can have the ratio with the correct error bars (using the binomial statistic law).
 
 
 
