@@ -14,6 +14,26 @@ First we evaluate this study with a WJets sample binned in HT.
 HT Bins: 100-200, 200-400, 400-600, 600-800, 800-1200, 1200-2500, 2500-Inf
 And we compared the results with: AN2015_058_v3
 Our goal is to reproduce the efficiency distribution of the ratio Reco/Gen particles reported in pag. 21 of this AN (HEEP ID/gen points)
+To run this analisys:
+1. cd CMSSW*/src/ (used 7_4_15)
+2. cmsenv
+3. cd DibosonAnalysis
+4. ln -sf analysisClass_ttbarStudy.C src/analysisClass.C
+5. make clean
+6. make
+7. ./main config/inputListExample.txt config/cutFile_mainDiBosonSelection.txt tree/tree output/rootFile output/cutEfficiencyFile
+
+The output (rootFile) contains 2 histograms which can be used to compute the ratio between the number of particles at genLevel and the reco particles which pass the lepton ID.
+At genLevel the only selectio is very loose:
+* pt>30 GeV
+* |eta|<2.5
+whilw the request on the recoLepton is just related to the DeltaR in respect to the gen one. We search for the closest (to the gen lepton) reco lepton, meaning with the minimun DeltaR; if it is less then 0.1 the particle reconstructed is associated with the gen one and is marked as _good_. These _good_ reco particles are requested to pass the ID to be counted in the efficiency.
+
+
+
+
+
+
 
 ##Study with WPrime samples
 
