@@ -7,7 +7,7 @@ The variables have been taken from:
 * <https://twiki.cern.ch/twiki/bin/view/CMS/SWGuideMuonIdRun2#HighPt_Muon>
 
 So HEEP V6.0 for electrons and High_Pt for muons.
-The MC version of the samples are:
+The MC version of the samples are: /*/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM
 
 ##W+Jets study
 First we evaluate this study with a WJets sample binned in HT. 
