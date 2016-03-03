@@ -16,6 +16,7 @@ HT Bins: 100-200, 200-400, 400-600, 600-800, 800-1200, 1200-2500, 2500-Inf
 And we compared the results with: AN2015_058_v3
 Our goal is to reproduce the efficiency distribution of the ratio Reco/Gen particles reported in pag. 21 of this AN (HEEP ID/gen points)
 To run this analisys:
+
 1. cd CMSSW*/src/ (used 7_4_15)
 2. cmsenv
 3. cd DibosonAnalysis
@@ -39,6 +40,7 @@ For the next step in our test for the lepton ID we used 2 WPrimeToLNu samples. T
 In this case the efficiency is computed between the reco particle and the reco particle passing the ID: (#reco particle passing the ID/#reco particle).
 The matching with the gen particle and the request for the gen particle are the same of the study presented above.
 The only difference is the point 4. of the analysis step:
+
 4'. ln -sf analysisClass_ttbarStudy_WPrimeControl.C src/analysisClass.C
 
 
