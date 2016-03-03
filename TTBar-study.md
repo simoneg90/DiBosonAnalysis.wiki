@@ -54,10 +54,6 @@ The final step requires plotting. We use a .cc program called doPlots.cc. Its us
 Its outputs are 2 files (histogram.png and histogram.pdf) which contain the THstack of the MC samples with the Data superimposed (if data are in the plotList.txt) and the pull underneath it.
 The schema of plotList.txt is:
 
-| legName   | file      | wgt     |
-| --------- | --------- | ------- |
-| BKG       | rootfile  | weight  |
-
 | legName   | file      | wgt     | var            | cut        | bin      | min    | Max   | title   | title   |
 | --------- | --------- | ------- | -------------- | ---------- | -------- | ------ | ----- | ------- | ------- |
 | BKG       | rootfile  | weight  | variableToPlot | cutToApply | histoBin | xMin   | xMax  | xTitle  | yTitle  |
@@ -66,5 +62,6 @@ The schema of plotList.txt is:
 | data      | rootfile3 | 1       | variableToPlot | cutToApply | histoBin | xMin   | xMax  | xTitle  | yTitle  |
 | signal    | rootfile4 | 1       | variableToPlot | cutToApply | histoBin | xMin   | xMax  | xTitle  | yTitle  |
 
+Of course this is only a schematic table, you don't have to put '|' in your plotList.txt as well as you don't have to put the title for each columns (legName, file, ...).
 If cuts are not necessary, just put '-' instead of cutToApply. The labels 'data' and 'signal' *must not* have capital letters or numbers. Are possible more files for data and signal, and many signals files (each one with a different label).
 
