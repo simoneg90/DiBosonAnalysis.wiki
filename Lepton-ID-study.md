@@ -33,7 +33,7 @@ At genLevel the only selectio is very loose:
 while the request on the recoLepton is just related to the DeltaR in respect to the gen one. We search for the closest (to the gen lepton) reco lepton, meaning with the minimun DeltaR; if it is less then 0.1 the particle reconstructed is associated with the gen one and is marked as _good_. These _good_ reco particles are requested to pass the ID to be counted in the efficiency.
 To compute the efficiency, for now we use just a TGraphAsymmErrors computed 'online' with root -l output.root. Using the function Divide(), we can have the ratio with the correct error bars (using the binomial statistic law).
 The reference class can be found here <https://root.cern.ch/doc/master/classTGraphAsymmErrors.html>.
-To do so (for electrons), open the output file with root, declare a TGraphAsymmErrors* gr=TGraphAsymmErrors(), gr->Divide(ele_recoGoodPrimo_, ele_N_), gr->Draw("ZAP").
+To do so (for electrons), open the output file with root, declare a gr=TGraphAsymmErrors(), gr->Divide(ele_recoGoodPrimo_, ele_N_), gr->Draw("ZAP").
 
 ##Study with WPrime samples
 For the next step in our test for the lepton ID we used 2 WPrimeToLNu samples. The one of 3600 GeV mass and the 4000 GeV mass for both electrons and muons, comparing our result with: AN2015_094_v4
@@ -43,7 +43,7 @@ The only difference is the point 4. of the analysis step:
 
 4'. ln -sf analysisClass_ttbarStudy_WPrimeControl.C src/analysisClass.C
 
-To obtain the ratio plot, open the output file with root, declare a TGraphAsymmErrors* gr=TGraphAsymmErrors(), gr->Divide(ele_GOOD_1, ele_RECO_1), gr->Draw("ZAP").
+To obtain the ratio plot, open the output file with root, declare a gr=TGraphAsymmErrors(), gr->Divide(ele_GOOD_1, ele_RECO_1), gr->Draw("ZAP").
 
 
 
