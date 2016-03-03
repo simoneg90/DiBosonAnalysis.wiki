@@ -54,11 +54,11 @@ The final step requires plotting. We use a .cc program called doPlots.cc. Its us
 Its outputs are 2 files (histogram.png and histogram.pdf) which contain the THstack of the MC samples with the Data superimposed (if data are in the plotList.txt) and the pull underneath it.
 The schema of plotList.txt is:
 
-* BKG * rootfile * weight * variableToPlot * cutToApply * histoBin * xMin * xMax * xTitle * yTitle*
-* BKG * rootfile1 * weight1 * variableToPlot * cutToApply * histoBin * xMin * xMax * xTitle * yTitle*
-* BKG1 * rootfile2 * weight2 * variableToPlot * cutToApply * histoBin * xMin * xMax * xTitle * yTitle*
-* data * rootfile3 * 1 * variableToPlot * cutToApply * histoBin * xMin * xMax * xTitle * yTitle*
-* signal * rootfile4 * 1 * variableToPlot * cutToApply * histoBin * xMin * xMax * xTitle * yTitle*
+*** BKG *** rootfile *** weight *** variableToPlot *** cutToApply *** histoBin *** xMin *** xMax *** xTitle *** yTitle***
+*** BKG *** rootfile1 *** weight1 *** variableToPlot *** cutToApply *** histoBin *** xMin *** xMax *** xTitle *** yTitle***
+*** BKG1 *** rootfile2 *** weight2 *** variableToPlot *** cutToApply *** histoBin *** xMin *** xMax *** xTitle * yTitle***
+*** data *** rootfile3 *** 1 *** variableToPlot *** cutToApply *** histoBin *** xMin *** xMax *** xTitle *** yTitle***
+*** signal *** rootfile4 *** 1 *** variableToPlot *** cutToApply *** histoBin *** xMin *** xMax *** xTitle *** yTitle***
 
 If cuts are not necessary, just put '-' instead of cutToApply. The labels 'data' and 'signal' *must not* have capital letters or numbers. Are possible more files for data and signal, and many signals files (each one with a different label).
 
