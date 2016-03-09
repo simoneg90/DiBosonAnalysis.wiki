@@ -62,4 +62,4 @@ The whole 'code' chain for superimposing two Graphs is:
     gr->GetYaxis()->SetTitle("#varepsilon")
     c1->SetGrid()
 
-!(https://www.dropbox.com/s/pj2frqm13ux5zkn/screen.tiff?dl=0)
+![](https://www.dropbox.com/s/pj2frqm13ux5zkn/screen.tiff?dl=0)
