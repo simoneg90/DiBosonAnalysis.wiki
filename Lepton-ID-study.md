@@ -44,6 +44,21 @@ The only difference is the point 4. of the analysis step:
 4'. ln -sf analysisClass_ttbarStudy_WPrimeControl.C src/analysisClass.C
 
 To obtain the ratio plot, open the output file with root, declare a gr=TGraphAsymmErrors(), gr->Divide(ele_GOOD_1, ele_RECO_1), gr->Draw("ZAP").
+The whole 'code' chain for superimposing two Graphs is:
 
-
+    TFile *_file0 = TFile::Open("eff_Wprime/WPrime_MuNu_3600/WPrime_MuNu_3600.root")
+    gr = new TGraphAsymmErrors()
+    gr->Divide(muon_GOOD_1, muon_RECO_1)
+    gr->Draw("ZAP")
+    TFile *_file1 = TFile::Open("eff_Wprime/WPrime_MuNu_4400/WPrime_MuNu_4400.root")
+    gr1 = new TGraphAsymmErrors()
+    gr1->Divide(muon_GOOD_1, muon_RECO_1)
+    gr->SetLineColor(kRed)
+    gr->SetMarkerColor(kRed)
+    gr1->SetLineColor(kBlue)
+    gr1->SetMarkerColor(kBlue)
+    gr1->Draw("SAMEZP")
+    gr->GetXaxis()->SetTitle("pt [GeV]")
+    gr->GetYaxis()->SetTitle("#varepsilon")
+    c1->SetGrid()
 
