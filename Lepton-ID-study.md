@@ -64,8 +64,8 @@ The whole 'code' chain for superimposing two Graphs is:
     gr->GetXaxis()->SetTitle("pt [GeV]")
     gr->GetYaxis()->SetTitle("#varepsilon")
     c1->SetGrid()
-For the Electron channel we obtained:
+For Electrons channel we obtained:
 ![Electron Efficiency](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/electron_EffWPrime.png)
 
-While for the Muons:
+While for Muons:
 ![Muon Efficiency](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/muon_EffWPrime.png)
