@@ -35,6 +35,9 @@ To compute the efficiency, for now we use just a TGraphAsymmErrors computed 'onl
 The reference class can be found here <https://root.cern.ch/doc/master/classTGraphAsymmErrors.html>.
 To do so (for electrons), open the output file with root, declare a gr=TGraphAsymmErrors(), gr->Divide(ele_recoGoodPrimo_, ele_N_), gr->Draw("ZAP").
 
+![Efficiency Results](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/eff_electronsWJets.pdf)
+
+
 ##Study with WPrime samples
 For the next step in our test for the lepton ID we used 2 WPrimeToLNu samples. The one of 3600 GeV mass and the 4000 GeV mass for both electrons and muons, comparing our result with: AN2015_094_v4
 In this case the efficiency is computed between the reco particle and the reco particle passing the ID: (#reco particle passing the ID/#reco particle).
