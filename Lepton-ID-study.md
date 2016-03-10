@@ -1,4 +1,4 @@
-![Efficiency Results](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/eff_electronsWJets.pdf)Welcome to the DiBosonAnalysis wiki!
+Welcome to the DiBosonAnalysis wiki!
 (First test of the Twiki page, cosmetics will be done after...)
 
 We perform a study to evaluate the ID for leptons used in our program.
@@ -35,7 +35,7 @@ To compute the efficiency, for now we use just a TGraphAsymmErrors computed 'onl
 The reference class can be found here <https://root.cern.ch/doc/master/classTGraphAsymmErrors.html>.
 To do so (for electrons), open the output file with root, declare a gr=TGraphAsymmErrors(), gr->Divide(ele_recoGoodPrimo_, ele_N_), gr->Draw("ZAP").
 
-![Efficiency Results](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/eff_electronsWJets.pdf)
+![Efficiency Results](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/lepton_pt.png)
 
 
 ##Study with WPrime samples
