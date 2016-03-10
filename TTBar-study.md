@@ -73,7 +73,15 @@ To create more then one plot at once, you can use the doManyPlots.py script:
 
 where rootList.txt is:
 
-| legName   | file      | wgt     |
-| --------- | --------- | ------- |
-| BKG       | file.root |  120    |
-| BKG1      | file1.root |  10    |
+| legName   | file       | wgt     |
+| --------- | ---------- | ------- |
+| BKG       | file.root  |  120    |
+| BKG1      | file1.root |  10     |
+
+and cut_list.txt is:
+
+| variable   | cut        | bins    | xMin    | xMax    | xTitle  | yTitle  |
+| ---------- | ---------- | ------- | ------- | ------- | ------- | ------- |
+| leptonPt   | "eta<2.1"  |  10     |  10     | 20      |  pt[GeV]|  Evt    |
+| W_pt       | "pt>120"   |  500    |  100    | 500     |  pt[GeV]|  EvT    |
+
