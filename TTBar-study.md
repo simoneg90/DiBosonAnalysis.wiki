@@ -6,13 +6,13 @@ The first part of the study has been focused on the cut based part. The requirem
 
 The analysis steps to reproduce this analysis are:
 
- 1.   cd CMSSW*/src/ (used 7_4_15)
- 2.   cmsenv
- 3.   cd DibosonAnalysis
- 4.   ln -sf analysisClass_ttbarEfficiency.C src/analysisClass.C
- 5.   make clean
- 6.   make
- 7.   ./main config/inputListExample.txt config/cutFile_ttbarSelection.txt tree/tree output/rootFile output/cutEfficiencyFile
+    cd CMSSW*/src/ (used 7_4_15)
+    cmsenv
+    cd DibosonAnalysis
+    ln -sf analysisClass_ttbarEfficiency.C src/analysisClass.C
+    make clean
+    make
+    ./main config/inputListExample.txt config/cutFile_ttbarSelection.txt tree/tree output/rootFile output/cutEfficiencyFile
 
 This can be done to test the program on one or more rootFiles.
 However the samples used for this study are:
@@ -65,4 +65,14 @@ The schema of plotList.txt is:
 Of course this is only a schematic table, you don't have to put '|' in your plotList.txt as well as you don't have to put the title for each columns (legName, file, ...).
 
 If cuts are not necessary, just put '-' instead of cutToApply. The labels 'data' and 'signal' *must not* have capital letters or numbers. Are possible more files for data and signal, and many signals files (each one with a different label).
+To create more then one plot at once, you can use the doManyPlots.py script:
 
+    cd DibosonAnalysis
+    mkdir plotFolder
+    ./scripts/doManyPlots.py -i rootList.txt -l cut_list.txt -L 1.78 -P plotFolder/
+
+where rootList.txt is:
+| legName   | file      | wgt     |
+| --------- | --------- | ------- |
+| BKG       | file.root |  120    |
+| BKG1      | file1.root |  10    |
