@@ -51,7 +51,7 @@ The final step requires plotting. We use a .cc program called doPlots.cc. Its us
     cd DibosonAnalysis
     ./doPlots plotList.txt lumi[fb-1] outName
 
-Its outputs are 2 files (histogram.png and histogram.pdf) which contain the THstack of the MC samples with the Data superimposed (if data are in the plotList.txt) and the pull underneath it.
+Its outputs are 3 files (outName.png, outName.pdf and outName.root) which contain the THstack of the MC samples with the Data superimposed (if data are in the plotList.txt) and the pull underneath it.
 The schema of plotList.txt is:
 
 | legName   | file      | wgt     | var            | cut        | bin      | min    | Max   | title   | title   |
