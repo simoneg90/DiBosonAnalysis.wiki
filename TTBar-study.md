@@ -26,30 +26,30 @@ The description of these samples can be found in: AN2015_196_v8
 We used: /*/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM version, while for the Data we used: Run2015D-PromptReco-v4/MINIAOD + Run2015D-05Oct2015-v1/MINIAOD
 We have to run on the CRAB output for both Data and MC. To do so, we first need a list of files to run on:
 
-* cd DibosonAnalysis
-* ./scripts/makeList.sh /pnfs/..../0000/ analysisFolder/Dataset/outputList
+    cd DibosonAnalysis
+    ./scripts/makeList.sh /pnfs/..../0000/ analysisFolder/Dataset/outputList
 
 _BEWARE_ outputList is only the name of the file without the .txt at the end! Please do not add the extension!
 This has to be done for each dataset.
 Then we need to run the analysis on those lists:
 
-* cd DibosonAnalysis
-* mkdir outputFolder
-* ./scripts/myLaunchAnalisys.sh analysisFolder/ outputFolder/
+    cd DibosonAnalysis
+    mkdir outputFolder
+    ./scripts/myLaunchAnalisys.sh analysisFolder/ outputFolder/
 
 This script submit in batch all the jobs, using the submit_batch_T2_split.py script.
 The next step is to hadd all those files in one for each 
 
-* cd DibosonAnalysis
-* mkdir rootFolder/
-* ./scripts/haddFile.sh outputFolder/ rootFolder/
+    cd DibosonAnalysis
+    mkdir rootFolder/
+    ./scripts/haddFile.sh outputFolder/ rootFolder/
 
 This bash script will hadd every reduced_skim.root file in a rootFile with the dataset name in another folder used only for this type of data (/t3 can be used).
 
 The final step requires plotting. We use a .cc program called doPlots.cc. Its usage is easy:
 
-* cd DibosonAnalysis
-* ./doPlots plotList.txt lumi[fb-1]
+    cd DibosonAnalysis
+    ./doPlots plotList.txt lumi[fb-1] outName
 
 Its outputs are 2 files (histogram.png and histogram.pdf) which contain the THstack of the MC samples with the Data superimposed (if data are in the plotList.txt) and the pull underneath it.
 The schema of plotList.txt is:
