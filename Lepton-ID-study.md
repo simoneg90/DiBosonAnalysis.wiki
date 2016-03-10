@@ -35,7 +35,7 @@ To compute the efficiency, for now we use just a TGraphAsymmErrors computed 'onl
 The reference class can be found here <https://root.cern.ch/doc/master/classTGraphAsymmErrors.html>.
 To do so (for electrons), open the output file with root, declare a gr=TGraphAsymmErrors(), gr->Divide(ele_recoGoodPrimo_, ele_N_), gr->Draw("ZAP").
 
-![Efficiency Results](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/lepton_pt.png)
+![Efficiency Results](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/electron_EffWJets.png)
 
 
 ##Study with WPrime samples
@@ -64,4 +64,8 @@ The whole 'code' chain for superimposing two Graphs is:
     gr->GetXaxis()->SetTitle("pt [GeV]")
     gr->GetYaxis()->SetTitle("#varepsilon")
     c1->SetGrid()
+For the Electron channel we obtained:
+![Electron Efficiency](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/electron_EffWPrime.png)
 
+While for the Muons:
+![Muon Efficiency](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/muon_EffWPrime.png)
