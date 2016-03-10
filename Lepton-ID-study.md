@@ -1,4 +1,4 @@
-Welcome to the DiBosonAnalysis wiki!
+![Efficiency Results](https://github.com/simoneg90/DiBosonAnalysis/blob/master/sample_images/eff_electronsWJets.pdf)Welcome to the DiBosonAnalysis wiki!
 (First test of the Twiki page, cosmetics will be done after...)
 
 We perform a study to evaluate the ID for leptons used in our program.
