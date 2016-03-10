@@ -72,6 +72,7 @@ To create more then one plot at once, you can use the doManyPlots.py script:
     ./scripts/doManyPlots.py -i rootList.txt -l cut_list.txt -L 1.78 -P plotFolder/
 
 where rootList.txt is:
+
 | legName   | file      | wgt     |
 | --------- | --------- | ------- |
 | BKG       | file.root |  120    |
