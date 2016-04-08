@@ -35,7 +35,7 @@ Then we need to run the analysis on those lists:
 
     cd DibosonAnalysis
     mkdir outputFolder
-    ./scripts/myLaunchAnalisys.sh analysisFolder/ outputFolder/
+    ./scripts/myLaunchAnalysis.sh analysisFolder/ outputFolder/
 
 This script submit in batch all the jobs, using the submit_batch_T2_split.py script.
 The next step is to hadd all those files in one for each 
