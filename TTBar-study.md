@@ -42,7 +42,7 @@ The next step is to hadd all those files in one for each
 
     cd DibosonAnalysis
     mkdir rootFolder/
-    ./scripts/haddFile.sh outputFolder/ rootFolder/
+    ./scripts/haddFile.sh outputFolder/ rootFolder/ username[for /t3 folder]
 
 This bash script will hadd every reduced_skim.root file in a rootFile with the dataset name in another folder used only for this type of data (/t3 can be used).
 
