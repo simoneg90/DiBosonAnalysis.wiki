@@ -49,7 +49,7 @@ This bash script will hadd every reduced_skim.root file in a rootFile with the d
 The final step requires plotting. We use a .cc program called doPlots.cc. Its usage is easy:
 
     cd DibosonAnalysis
-    ./doPlots plotList.txt lumi[fb-1] outName efficiency_file scaleMC
+    ./doPlots plotList.txt lumi[fb-1] outName efficiency_file scaleMC superimposeAndRescaleTo1
 
 Its outputs are 3 files (outName.png, outName.pdf and outName.root) which contain the THstack of the MC samples with the Data superimposed (if data are in the plotList.txt) and the pull underneath it.
 The schema of plotList.txt is:
@@ -69,7 +69,7 @@ To create more then one plot at once, you can use the doManyPlots.py script:
 
     cd DibosonAnalysis
     mkdir plotFolder
-    ./scripts/doManyPlots.py -i rootList.txt -l cut_list.txt -L 1.78 -P plotFolder/ -d doScale
+    ./scripts/doManyPlots.py -i rootList.txt -l cut_list.txt -L 1.78 -P plotFolder/ -d doScale -S superimposeAndRescaleTo1
 
 where rootList.txt is:
 
