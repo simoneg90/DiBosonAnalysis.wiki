@@ -69,7 +69,7 @@ To create more then one plot at once, you can use the doManyPlots.py script:
 
     cd DibosonAnalysis
     mkdir plotFolder
-    ./scripts/doManyPlots.py -i rootList.txt -l cut_list.txt -L 1.78 -P plotFolder/ -d doScale -S superimposeAndRescaleTo1
+    ./scripts/doManyPlots.py -i rootList.txt -l cut_list.txt -L 1.78 -P plotFolder/ -d doScale -S superimposeAndRescaleTo1 -Y doLogYScale
 
 where rootList.txt is:
 
